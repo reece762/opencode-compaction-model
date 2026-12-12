@@ -1,0 +1,23 @@
+export default {
+  "panel.title": "Context compaction",
+  "panel.menuOpen": "Open context compaction",
+  "panel.timeout":
+    "The plugin's main process did not answer. Restart the app after updating the plugin, then retry.",
+  "row.model": "Model",
+  "row.variant": "Reasoning effort",
+  "model.inherit": "Follow the session's model",
+  "model.inherit.short": "Session model",
+  "model.search": "Search models",
+  "model.empty": "No matching models",
+  "variant.default": "Default",
+  "variant.unavailable": "This model declares no variants",
+  "save": "Save",
+  "saved": "Saved",
+  "saveFailed": "The config could not be saved",
+  "empty.models": "No models are available for this project.",
+  "effective.project": "{{model}} (from this project)",
+  "effective.global": "{{model}} (from global config)",
+  "effective.session": "Follows the session's model",
+  "error.read": "Could not read the config: {{message}}",
+  "retry": "Retry",
+} as const
