@@ -1,0 +1,20 @@
+{
+  "panel.title": "上下文压缩",
+  "row.model": "模型",
+  "row.variant": "推理强度",
+  "model.inherit": "跟随会话模型",
+  "model.inherit.short": "会话模型",
+  "model.search": "搜索模型",
+  "model.empty": "没有匹配的模型",
+  "variant.default": "默认",
+  "variant.unavailable": "该模型没有可选的变体",
+  "save": "保存",
+  "saved": "已保存",
+  "saveFailed": "配置文件保存失败",
+  "empty.models": "该项目没有可用的模型。",
+  "effective.project": "{{model}}（来自本项目）",
+  "effective.global": "{{model}}（来自全局配置）",
+  "effective.session": "跟随会话的模型",
+  "error.read": "读取配置文件失败：{{message}}",
+  "retry": "重试"
+}

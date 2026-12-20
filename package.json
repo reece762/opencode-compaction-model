@@ -1,6 +1,6 @@
 {
   "name": "opencode-compaction-model",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Pick, per project, the model and reasoning effort that compacts context, from a side panel in OpenCode",
   "type": "module",
   "license": "MIT",
@@ -22,10 +22,10 @@
     "variant"
   ],
   "exports": {
-    "./gui-experimental": "./dist/gui-experimental.cjs"
+    "./gui-experimental": "./gui/plugin.toml"
   },
   "files": [
-    "dist"
+    "gui"
   ],
   "scripts": {
     "build": "vite build",
@@ -40,14 +40,13 @@
       "optional": true
     }
   },
-  "dependencies": {
-    "jsonc-parser": "^3.3.1"
-  },
+  "dependencies": {},
   "devDependencies": {
     "@opencode/client": "2.3.0",
     "@opencode/plugin": "2.3.0",
     "@types/node": "24.12.2",
     "effect": "4.1.0",
+    "jsonc-parser": "^3.3.1",
     "solid-js": "^1.9.9",
     "typescript": "^5.9.3",
     "vite": "^7.1.0",

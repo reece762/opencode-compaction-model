@@ -1,0 +1,20 @@
+{
+  "panel.title": "上下文壓縮",
+  "row.model": "模型",
+  "row.variant": "推理強度",
+  "model.inherit": "跟隨工作階段模型",
+  "model.inherit.short": "工作階段模型",
+  "model.search": "搜尋模型",
+  "model.empty": "找不到符合的模型",
+  "variant.default": "預設",
+  "variant.unavailable": "這個模型沒有可選的變體",
+  "save": "儲存",
+  "saved": "已儲存",
+  "saveFailed": "設定檔儲存失敗",
+  "empty.models": "這個專案沒有可用的模型。",
+  "effective.project": "{{model}}（來自本專案）",
+  "effective.global": "{{model}}（來自全域設定）",
+  "effective.session": "跟隨工作階段的模型",
+  "error.read": "讀取設定檔失敗：{{message}}",
+  "retry": "重試"
+}

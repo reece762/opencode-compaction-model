@@ -1,0 +1,10 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "opencode-compaction-model"
+name = "Compaction Model"
+version = "0.2.0"
+contract = "1.20"
+description = "Pick, per project, the model and reasoning effort that compacts context, from a side panel in OpenCode"
+license = "MIT"
+authors = ["reece762"]
+homepage = "https://github.com/reece762/opencode-compaction-model#readme"
+capabilities = ["workspace-write"]
